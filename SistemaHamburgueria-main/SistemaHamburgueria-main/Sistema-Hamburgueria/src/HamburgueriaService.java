@@ -5,13 +5,13 @@ public class HamburgueriaService {
     private ArrayList<Cliente> clientes = new ArrayList<>();
     private ArrayList<Pedido> pedidos = new ArrayList<>();
 
-    //TODOS OS MÉTODOS TEM QUE SER ALTERADAS E DEVIDAMENTE IMPLEMENTADAS
+    
     public boolean cadastrarItem(ItemCardapio item){
         return false;
     }
 
     public void buscarItemPorId(int id) {
-        //troque o retorno para 'ItemCardapio'
+       
     }
 
     public boolean removerItem(int id){
@@ -23,7 +23,7 @@ public class HamburgueriaService {
     }
 
     public void buscarClientePorId(int id) {
-        //troque o retorno para 'Cliente'
+      
     }
 
     public boolean removerCliente(int id) {
