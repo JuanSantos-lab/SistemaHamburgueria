@@ -29,7 +29,7 @@ public class Pedido {
         return status;
     }
 
-    //TODOS OS MÉTODOS TEM QUE SER ALTERADAS E DEVIDAMENTE IMPLEMENTADAS
+    
     public boolean adicionarItem(ItemCardapio item, int quantidade) {
         return false;
     }
